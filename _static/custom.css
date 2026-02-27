@@ -1,0 +1,16 @@
+/* Complexity table styling */
+table.complexity-table th,
+table.complexity-table td {
+  text-align: center;
+  padding: 0.4em 0.8em;
+}
+
+/* Code block tweaks */
+div.highlight pre {
+  font-size: 0.9em;
+}
+
+/* Admonition tweaks */
+.admonition.tip {
+  border-left-color: #28a745;
+}

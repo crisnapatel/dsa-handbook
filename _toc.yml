@@ -1,0 +1,47 @@
+format: jb-book
+root: content/index
+parts:
+  - caption: "Part I — Foundations"
+    chapters:
+      - file: content/ch01/complexity
+
+  - caption: "Part II — Linear Data Structures"
+    chapters:
+      - file: content/ch02/arrays
+      - file: content/ch03/linked-lists
+      - file: content/ch04/stacks-and-queues
+      - file: content/ch05/hash-tables
+
+  - caption: "Part III — Sorting & Searching"
+    chapters:
+      - file: content/ch06/elementary-sorts
+      - file: content/ch07/efficient-sorts
+      - file: content/ch08/searching
+
+  - caption: "Part IV — Trees"
+    chapters:
+      - file: content/ch09/binary-trees-and-bst
+      - file: content/ch10/tree-traversals
+      - file: content/ch11/balanced-trees
+      - file: content/ch12/heaps
+
+  - caption: "Part V — Graphs"
+    chapters:
+      - file: content/ch13/graph-basics
+      - file: content/ch14/graph-traversals
+      - file: content/ch15/shortest-paths
+      - file: content/ch16/minimum-spanning-trees
+
+  - caption: "Part VI — Advanced Data Structures"
+    chapters:
+      - file: content/ch17/tries
+      - file: content/ch18/segment-and-fenwick-trees
+      - file: content/ch19/union-find
+
+  - caption: "Part VII — Problem Solving Patterns"
+    chapters:
+      - file: content/ch20/recursion-and-backtracking
+      - file: content/ch21/greedy-algorithms
+      - file: content/ch22/dynamic-programming
+      - file: content/ch23/two-pointer-and-sliding-window
+      - file: content/ch24/advanced-patterns
